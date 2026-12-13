@@ -8,7 +8,7 @@
 
 从 `zzgosh/rule-set` 选择同一个已核对的提交，比较新旧名单，将文件复制到各机 mihomo 配置目录下的 `rules/direct-cn.yaml`。记录提交号和文件校验值，更新前保留上一版。使用本地文件可以避免远端提交自动改变直连范围。
 
-以下片段说明如何引用，不能直接替换完整配置。保留已有的网络管理、局域网和强制代理规则。只有需要直连的 TCP 请求才使用这条例外。
+以下片段说明如何引用，不能直接替换完整配置。把现有 SSH、Tailscale、局域网、DNS 和强制代理规则放在这条例外之前。示例只对 TCP 80、443 端口放行，其他端口（如 SSH 的 22）和 UDP 不命中。端口不能识别应用协议，复用 443 的 SSH 等连接仍需优先单独处理。
 
 ```yaml
 rule-providers:
@@ -20,7 +20,7 @@ rule-providers:
 
 rules:
   # 放在更高优先级的例外之后、普通公网流量的兜底规则之前。
-  - AND,((NETWORK,TCP),(RULE-SET,direct-cn)),DIRECT
+  - AND,((NETWORK,TCP),(DST-PORT,80/443),(RULE-SET,direct-cn)),DIRECT
 ```
 
 名单自身不指定出口。若目标是让未列出的公网主机默认走代理，必须另外检查原配置中的直连规则和最终出口，尤其是 `GEOSITE,cn`、`GEOIP,CN` 和 UDP 规则。SSH、Tailscale、DNS 和代理节点的连通性应独立验证，不依赖这份业务名单。发布或下载文件不会自动启用它。
