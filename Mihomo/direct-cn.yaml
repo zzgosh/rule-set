@@ -1,0 +1,63 @@
+# 只匹配列出的完整主机名。新增子域名需要单独审核。
+payload:
+  # 开发与协作
+  - DOMAIN,jihulab.com
+  - DOMAIN,gitlab.cn
+  - DOMAIN,docs.gitlab.cn
+  - DOMAIN,gitee.com
+  - DOMAIN,www.feishu.cn
+  - DOMAIN,www.dingtalk.com
+  - DOMAIN,docs.qq.com
+
+  # 搜索、地图与出行
+  - DOMAIN,baidu.com
+  - DOMAIN,www.baidu.com
+  - DOMAIN,map.baidu.com
+  - DOMAIN,pan.baidu.com
+  - DOMAIN,amap.com
+  - DOMAIN,www.amap.com
+  - DOMAIN,www.12306.cn
+  - DOMAIN,kyfw.12306.cn
+
+  # 通讯、邮箱与社区
+  - DOMAIN,weixin.qq.com
+  - DOMAIN,mp.weixin.qq.com
+  - DOMAIN,wx.qq.com
+  - DOMAIN,mail.qq.com
+  - DOMAIN,mail.163.com
+  - DOMAIN,zhihu.com
+  - DOMAIN,www.zhihu.com
+  - DOMAIN,zhuanlan.zhihu.com
+  - DOMAIN,douban.com
+  - DOMAIN,www.douban.com
+  - DOMAIN,movie.douban.com
+  - DOMAIN,book.douban.com
+  - DOMAIN,weibo.com
+  - DOMAIN,www.weibo.com
+  - DOMAIN,www.xiaohongshu.com
+
+  # 影音
+  - DOMAIN,b23.tv
+  - DOMAIN,bilibili.com
+  - DOMAIN,www.bilibili.com
+  - DOMAIN,api.bilibili.com
+  - DOMAIN,space.bilibili.com
+  - DOMAIN,live.bilibili.com
+  - DOMAIN,www.douyin.com
+  - DOMAIN,music.163.com
+  - DOMAIN,v.qq.com
+  - DOMAIN,y.qq.com
+  - DOMAIN,www.iqiyi.com
+
+  # 购物与本地生活
+  - DOMAIN,jd.com
+  - DOMAIN,www.jd.com
+  - DOMAIN,item.jd.com
+  - DOMAIN,taobao.com
+  - DOMAIN,www.taobao.com
+  - DOMAIN,item.taobao.com
+  - DOMAIN,www.tmall.com
+  - DOMAIN,detail.tmall.com
+  - DOMAIN,www.alipay.com
+  - DOMAIN,www.meituan.com
+  - DOMAIN,www.dianping.com
