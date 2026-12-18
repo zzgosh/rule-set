@@ -5,6 +5,7 @@ payload:
   - DOMAIN,gitlab.cn
   - DOMAIN,docs.gitlab.cn
   - DOMAIN,token-lab.cn
+  - DOMAIN,token-lab.com
   - DOMAIN,gitee.com
   - DOMAIN,www.feishu.cn
   - DOMAIN,www.dingtalk.com
